@@ -11,7 +11,7 @@ if (!Number.isInteger(a) || !Number.isInteger(b) || a <= 0 || b <= 0) {
 
     for (let i = menor; i >= 2; i--) {
         if (a % i === 0 && b % i === 0) {
-            mdc = 1
+            mdc = i
             break
         }
     }
